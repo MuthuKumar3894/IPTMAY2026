@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/muthu/IdeaProjects/MavenProject/src/test/java/TestNgRunner/GroupsFeature.java">
+        <groups>
+            <define name="Living">
+                <include name="Animal"></include>
+                <include name="Bird"></include>
+            </define>
+            <define name="Non-Living">
+                <include name="Electronic"></include>
+            </define>
+            <run>
+                <exclude name="Living"></exclude>
+                <include name="Non-Living"></include>
+            </run>
+        </groups>
+        <classes>
+            <class name="TestNgRunner.GroupsFeature">
+            </class>
+        </classes>
+    </test>
+</suite>
